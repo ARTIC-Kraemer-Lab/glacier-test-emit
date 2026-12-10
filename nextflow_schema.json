@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GLACIER test emit parameters",
+  "type": "object",
+  "properties": {
+    "message": {
+      "type": "string",
+      "default": "hello",
+      "description": "Text written to output.txt."
+    },
+    "outdir": {
+      "type": "string",
+      "format": "directory-path",
+      "default": "./results",
+      "description": "Output directory."
+    },
+    "sleep_seconds": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 0,
+      "description": "Seconds to wait before writing or failing."
+    },
+    "fail": {
+      "type": "boolean",
+      "default": false,
+      "description": "Exit with an error after the optional sleep."
+    }
+  },
+  "additionalProperties": false
+}
